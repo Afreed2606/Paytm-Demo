@@ -1,0 +1,151 @@
+/* Reset and base */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: #002e6e;
+    color: white;
+    padding: 15px 0;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: lowercase;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #00b9f1;
+}
+
+nav a {
+    color: white;
+    margin-left: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.login-btn {
+    background-color: #00b9f1;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: 600;
+    color: #002e6e;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #0086c7;
+}
+
+/* Hero */
+.hero {
+    background: #00b9f1;
+    color: white;
+    text-align: center;
+    padding: 100px 20px 80px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin: 0 0 20px;
+    font-weight: 900;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    margin-bottom: 35px;
+}
+
+.btn-primary {
+    background: white;
+    color: #002e6e;
+    padding: 15px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #d6eaff;
+}
+
+/* Services */
+.services {
+    margin: 50px auto 100px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    width: 220px;
+    background: #f5f7fa;
+    border-radius: 15px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 25px 15px;
+    margin: 15px;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.service-card img {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    margin: 0 0 10px;
+    color: #002e6e;
+}
+
+.service-card p {
+    color: #555;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    background: #002e6e;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+}
